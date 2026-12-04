@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms humanit_reentrancy_blocked
+#print axioms humanit_underpaid_rejected
+#print axioms humanit_zero_owner_rejected
+#print axioms humanit_mint_preserves_cap
+#print axioms humanit_mint_conserves_supply_diff
+end LeanVerify
